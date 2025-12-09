@@ -1,0 +1,96 @@
+/* pages/home/home.wxss */
+.home-container {
+  align-items: center;
+  justify-content: space-between;
+  padding: 60rpx 40rpx 80rpx;
+}
+
+.header {
+  text-align: center;
+  margin-top: 40rpx;
+}
+
+.logo-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.title {
+  display: block;
+  font-size: 56rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.subtitle {
+  display: block;
+  font-size: 28rpx;
+  color: #999;
+}
+
+.illustration {
+  position: relative;
+  width: 400rpx;
+  height: 400rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 80rpx 0;
+}
+
+.circle-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+  border-radius: 50%;
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+.big-emoji {
+  font-size: 160rpx;
+  position: relative;
+  z-index: 1;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+
+.intro-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.intro-desc {
+  display: block;
+  font-size: 26rpx;
+  color: #666;
+}
+
+.disclaimer {
+  margin-top: 40rpx;
+  text-align: center;
+}
+
+.disclaimer text {
+  font-size: 22rpx;
+  color: #999;
+  line-height: 1.6;
+}

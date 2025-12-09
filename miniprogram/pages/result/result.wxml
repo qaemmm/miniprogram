@@ -1,0 +1,40 @@
+<!--pages/result/result.wxml-->
+<view class="container result-container">
+  <!-- 祝贺区域 -->
+  <view class="congrats-section">
+    <view class="congrats-icon">🎉</view>
+    <text class="congrats-text">评估完成！</text>
+  </view>
+
+  <!-- 结果卡片 -->
+  <view class="result-card">
+    <view class="result-title">你的预期寿命是</view>
+    
+    <view class="age-display">
+      <text class="age-number">{{predictedAge}}</text>
+      <text class="age-unit">岁</text>
+    </view>
+
+    <view class="result-subtitle">
+      基于30项健康指标综合评估
+    </view>
+  </view>
+
+  <!-- 提示信息 -->
+  <view class="tips-card">
+    <view class="tips-icon">💡</view>
+    <text class="tips-text">
+      这个数字仅供参考，健康的生活方式才是延长寿命的关键！
+    </text>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="action-buttons">
+    <view class="btn-secondary" bindtap="goHome">
+      返回首页
+    </view>
+    <view class="btn-primary" bindtap="retakeTest">
+      再测一次
+    </view>
+  </view>
+</view>

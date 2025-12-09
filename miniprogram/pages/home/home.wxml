@@ -1,0 +1,31 @@
+<!--pages/home/home.wxml-->
+<view class="container home-container">
+  <!-- Logo/标题区 -->
+  <view class="header">
+    <view class="logo-icon">🕐</view>
+    <text class="title">生命时钟</text>
+    <text class="subtitle">科学预测，健康生活</text>
+  </view>
+
+  <!-- 插画区 -->
+  <view class="illustration">
+    <view class="circle-bg"></view>
+    <text class="big-emoji">⏰</text>
+  </view>
+
+  <!-- 介绍文字 -->
+  <view class="intro">
+    <text class="intro-title">30道题，探索你的生命长度</text>
+    <text class="intro-desc">基于WHO及多项医学研究模型</text>
+  </view>
+
+  <!-- 开始按钮 -->
+  <view class="btn-primary" bindtap="startTest">
+    立即预测我的寿命
+  </view>
+
+  <!-- 声明 -->
+  <view class="disclaimer">
+    <text>* 测试结果仅供参考，不作为医疗诊断依据</text>
+  </view>
+</view>
